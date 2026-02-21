@@ -1,0 +1,58 @@
+# Java / Spring Boot
+*.class
+*.jar
+*.war
+*.ear
+target/
+.mvn/
+mvnw
+mvnw.cmd
+.idea/
+*.iml
+*.iws
+*.ipr
+.settings/
+.classpath
+.project
+bin/
+build/
+out/
+*.log
+
+# Node.js / Next.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.next/
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+.env*.local
+dist/
+coverage/
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Misc
+.cache/
+.temp/
+tmp/
